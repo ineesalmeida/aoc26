@@ -1,7 +1,7 @@
 package main
 
 import (
-	"advent-code/aoc2025/utils"
+	"advent-code/aoc2026/utils"
 	"fmt"
 	"log"
 	"time"
