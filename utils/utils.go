@@ -37,6 +37,12 @@ func PrintMatrixStr(warehouse []string) {
 	}
 }
 
+func PrintMatrixStrs(warehouse [][]string) {
+	for i := range len(warehouse) {
+		fmt.Printf("%s\n", strings.Join(warehouse[i], ", "))
+	}
+}
+
 func PrintMatrixRunes(warehouse [][]rune) {
 	for i := range len(warehouse) {
 		for j := range len(warehouse[0]) {
